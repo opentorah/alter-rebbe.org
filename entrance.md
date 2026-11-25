@@ -11,6 +11,7 @@
 
 - [О сайте](/note/about.html)
 - [Как читать документы](/note/help.html)
+- [Права](/note/rights.html)
 - [Инструкция по расшифровке](/note/contributing.html)
 - [Новости](/posts)
 - [Люди, места и организации](/name)
