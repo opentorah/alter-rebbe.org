@@ -25,3 +25,8 @@
 - [по архивам](/archive-collections)
 - [по датам](/archive-years)
 - [подряд](/archive-index.html)
+
+Связаться с нами:
+Leonid Dubinsky,
+[dub@opentorah.org](mailto:dub@opentorah.org),
+[Открытая Тора](http://www.opentorah.org/).
