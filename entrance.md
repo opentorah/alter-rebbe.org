@@ -9,10 +9,10 @@
 Помимо архивных документов, сайт дает возможность ознакомиться с книгами и историческими исследованиями, проследить
 упоминания отдельных личностей и мест в разных документах эпохи.
 
-- [О сайте](/note/about.html)
-- [Как читать документы](/note/help.html)
-- [Права](/note/rights.html)
-- [Инструкция по расшифровке](/note/contributing.html)
+- [О сайте](/manual/about.html)
+- [Как читать документы](/manual/help.html)
+- [Права](/manual/rights.html)
+- [Инструкция по расшифровке](/manual/contributing.html)
 - [Новости](/posts)
 - [Люди, места и организации](/name)
 - [Карта](/map)
@@ -26,7 +26,5 @@
 - [по датам](/archive-years)
 - [подряд](/archive-index.html)
 
-Связаться с нами:
-Leonid Dubinsky,
-[dub@opentorah.org](mailto:dub@opentorah.org),
+Связаться с нами: Leonid Dubinsky, [dub@opentorah.org](mailto:dub@opentorah.org),
 [Открытая Тора](http://www.opentorah.org/).
