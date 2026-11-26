@@ -165,6 +165,19 @@ History of the Jewish People" [CAHJP](http://cahjp.nli.org.il/) ("Централ
 
 - 2026: расшифровки и переводы документов выполняет Grok.
 
+## Где сайт цитируют
+
+Это не полный список.
+Здесь только публичные страницы, которые уже ссылаются на сайт.
+
+- 26 августа 2019.
+  Тема [«Сайт "Архив 19 кислева"»](https://forum.j-roots.info/viewtopic.php?t=8652) на форуме j-roots ссылается на
+  http://www.alter-rebbe.org/.
+- Тема [«Любавичская династия Шнеерсон»](https://forum.j-roots.info/viewtopic.php?t=2228&start=260), страница 14.
+  24 июля 2021 она ссылается на прошение вдовы 1813 года, обрезанной ссылкой на факсимиле `/rgia119/facsimile/…`.
+  10 января 2022 она ссылается на ревизскую сказку 1834 года по Яновичам, дело НИАБ 2640/1/57, и на факсимиле листа 216
+  (`/niab57/facsimile/216`).
+
 ## Colophon
 
 Documents are encoded using [TEI Guidelines](https://tei-c.org/guidelines/p5/).
@@ -174,7 +187,7 @@ https://github.com/dubinsky/site-publisher.
 
 Site is hosted by GitHub at https://www.alter-rebbe.org/.
 
-TODO mention CloudFlare worker.
+The Cloudflare worker redirects old short URLs to the written file path.
 
 Facsimiles are hosted in a public Google Cloud Storage bucket `facsimiles.alter-rebbe.org` and are retrievable only
 using exact URLs.
