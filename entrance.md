@@ -13,9 +13,11 @@
 - [Как читать документы](/manual/help.html)
 - [Права](/manual/rights.html)
 - [Инструкция по расшифровке](/manual/contributing.html)
+- [Списки имён](/manual/name-lists.html)
 - [Новости](/posts)
 - [Люди, места и организации](/name)
 - [Карта](/map)
+- [Заметки](/note)
 - [Хронология двух арестов](/note/arrests.html)
 
 
