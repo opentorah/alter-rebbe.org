@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<store ref="archive" plural="yes" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+<store ref="archive" plural="yes" xmlns:tei="http://www.tei-c.org/ns/1.0">
   <by selector="archive">
-    <xi:include href="archive/books.xml"/>
+    <file>books.xml</file>
     <!-- cgia -->
-    <xi:include href="archive/garf.xml"/>
-    <xi:include href="archive/lna.xml"/>
-    <xi:include href="archive/lvia.xml"/>
-    <xi:include href="archive/niab.xml"/>
-    <xi:include href="archive/rgada.xml"/>
-    <xi:include href="archive/rgia.xml"/>
-    <xi:include href="archive/rnb.xml"/>
-    <xi:include href="archive/cahjp.xml"/>
+    <file>garf.xml</file>
+    <file>lna.xml</file>
+    <file>lvia.xml</file>
+    <file>niab.xml</file>
+    <file>rgada.xml</file>
+    <file>rgia.xml</file>
+    <file>rnb.xml</file>
+    <file>cahjp.xml</file>
   </by>
 </store>

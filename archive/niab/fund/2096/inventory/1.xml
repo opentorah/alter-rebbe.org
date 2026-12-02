@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<store xmlns:xi="http://www.w3.org/2001/XInclude" n="1">
+<store n="1">
   <title xmlns="http://www.tei-c.org/ns/1.0"/>
   <body xmlns="http://www.tei-c.org/ns/1.0">
     <l>Опись № 1</l>
@@ -38,8 +38,8 @@
     </figure>
   </body>
   <by selector="case">
-    <xi:include href="1/case/19.xml"/>
-    <xi:include href="1/case/24.xml"/>
-    <xi:include href="1/case/45.xml"/>
+    <file>case/19.xml</file>
+    <file>case/24.xml</file>
+    <file>case/45.xml</file>
   </by>
 </store>

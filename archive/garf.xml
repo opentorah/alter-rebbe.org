@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<store xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+<store xmlns:tei="http://www.tei-c.org/ns/1.0">
   <name lang="ru" n="ГАРФ"/>
   <name lang="en" n="garf"/>
   <tei:title>Государственный архив российской федерации</tei:title>
   <tei:abstract><l><ref target="http://statearchive.ru/383">Вебсайт</ref></l></tei:abstract>
   <by selector="fund">
-    <xi:include href="garf/fund/109.xml"/>
+    <file>fund/109.xml</file>
   </by>
 </store>

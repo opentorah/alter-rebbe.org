@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<store xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" n="lvia">
+<store xmlns:tei="http://www.tei-c.org/ns/1.0" n="lvia">
   <tei:title><placeName ref="Литва">Литовский</placeName> государственный исторический архив (Вильнюс)</tei:title>
   <tei:abstract>Lietuvos valstybės istorijos archyvas, Vilnius (Vilniua?)</tei:abstract>
   <body>
@@ -15,6 +15,6 @@
     </p>
   </body>
   <by selector="fund">
-    <xi:include href="lvia/fund/378.xml"/>
+    <file>fund/378.xml</file>
   </by>
 </store>

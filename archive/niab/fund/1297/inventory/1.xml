@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<store xmlns:xi="http://www.w3.org/2001/XInclude" n="1">
+<store n="1">
   <title xmlns="http://www.tei-c.org/ns/1.0">Канцелярия генерал-губернатора <placeName ref="Витебск">витебского</placeName>, могилевского и смоленского,
   город <placeName ref="Витебск">Витебск</placeName> <placeName ref="Витебск">Витебского</placeName> уезда <placeName ref="Витебск">Витебской</placeName> губернии</title>
   <body xmlns="http://www.tei-c.org/ns/1.0">
@@ -94,11 +94,11 @@
     </figure>
   </body>
   <by selector="case">
-    <xi:include href="1/case/611.xml"/>
-    <xi:include href="1/case/12947.xml"/>
-    <xi:include href="1/case/16589.xml"/>
-    <xi:include href="1/case/18896.xml"/>
-    <xi:include href="1/case/21438.xml"/>
-    <xi:include href="1/case/25207.xml"/>
+    <file>case/611.xml</file>
+    <file>case/12947.xml</file>
+    <file>case/16589.xml</file>
+    <file>case/18896.xml</file>
+    <file>case/21438.xml</file>
+    <file>case/25207.xml</file>
   </by>
 </store>
