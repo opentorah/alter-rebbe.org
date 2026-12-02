@@ -2,7 +2,7 @@
 <store ref="book" plural="yes" xmlns:tei="http://www.tei-c.org/ns/1.0">
   <tei:title/>
   <by selector="book">
-    <file>book/derzhavin.xml</file>
-    <file>book/dubnov.xml</file>
+    <file>derzhavin.xml</file>
+    <file>dubnov.xml</file>
   </by>
 </store>
