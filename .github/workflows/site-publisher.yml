@@ -38,6 +38,12 @@ jobs:
 
       - name: Generate Site
         run: ./gradlew --no-daemon generateSite
+        env:
+          # Site.main reads SITE_PUBLISHER_PRODUCTION when --production is absent.
+          # build.gradle leaves site.production at its default (false), so local
+          # generateSite/serveSite do not pass --production and do not emit the
+          # Google Analytics tag. This step sets the flag for the Pages deploy.
+          SITE_PUBLISHER_PRODUCTION: "true"
 
       - name: Upload GitHub Pages from './_site' as an Artifact
         uses: actions/upload-pages-artifact@v5
