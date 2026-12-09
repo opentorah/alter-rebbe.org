@@ -3,5 +3,7 @@ self: OpenTorah/alter-rebbe.org
 includes:
   - repo: dubinsky/podval-gradle
     path: Podval/podval-gradle
+    property: podvalGradleDir
   - repo: dubinsky/site-publisher
     path: Podval/site-publisher
+    property: sitePublisherDir
